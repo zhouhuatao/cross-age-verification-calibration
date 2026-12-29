@@ -1,0 +1,4 @@
+﻿mode,correct,accuracy,false_accept,false_reject,far,tar
+original,7464,93.3,150,386,3.75,90.35
+balanced,7473,93.4125,118,409,2.95,89.775
+strict,7464,93.3,106,430,2.65,89.25
